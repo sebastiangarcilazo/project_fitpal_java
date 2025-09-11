@@ -44,7 +44,7 @@ It allows registering and managing **trainers, clients, administrators, users, e
 ### Español
 1. Clonar el repositorio:
 2. ```bash
-   git clone https://github.com/sebastiangarcilazo/proyect_fitpal.git
+   git clone https://github.com/sebastiangarcilazo/proyect_fitpal_java.git
     ```
 3. Importar el proyecto en **Eclipse**.  
 4. Configurar la conexión a la base de datos en el archivo de configuración.  
@@ -55,7 +55,7 @@ It allows registering and managing **trainers, clients, administrators, users, e
 ### English
 1. Clone the repository:
    ```bash
-   git clone https://github.com/sebastiangarcilazo/proyect_fitpal.git
+   git clone https://github.com/sebastiangarcilazo/proyect_fitpal_java.git
    ```
 2. Import the project into **Eclipse**.  
 3. Configure the database connection in the config file.  

@@ -1,5 +1,6 @@
 # Fitpal
-<img width="430" height="350" alt="image" src="https://github.com/user-attachments/assets/e4441738-6531-4505-ac5d-d1b24c18614f" />
+
+<img width="675" height="683" alt="image" src="https://github.com/user-attachments/assets/442c31bc-eeea-4baf-b3f7-86765fc1610b" />
 
 ## Descripción (Español)
 **Fitpal** es un programa avanzado desarrollado en **Java** con interfaz gráfica en **Swing/WindowBuilder** y conexión a **SQL** para la gestión integral de un gimnasio.  
@@ -63,7 +64,6 @@ It allows registering and managing **trainers, clients, administrators, users, e
    ```bash
    MainPanel.java
    ```
-   <img width="679" height="685" alt="image" src="https://github.com/user-attachments/assets/5f53c149-160c-4c11-9d51-494e6ba88dee" />
 
 
 Estado del proyecto / Project Status
